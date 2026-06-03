@@ -1,0 +1,17 @@
+{
+    "AddEducation": {
+        "College": "Anna University",
+        "Country": "India",
+        "Title": "B.Tech",
+        "Degree": "Electronics and Communication",
+        "Year": "2014"
+        
+    },
+    "ExistingEducation": {
+        "College": "Anna University",
+        "Country": "India",
+        "Title": "B.Tech",
+        "Degree": "Electronics and Communication",
+        "Year": "2014"
+    }
+}

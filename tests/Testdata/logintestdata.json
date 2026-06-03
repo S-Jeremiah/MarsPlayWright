@@ -1,0 +1,11 @@
+
+{
+    "ValidLogin":{
+    "emailId":"jeroshirley@gmail.com" ,
+    "password":"World!123"
+},
+    "changedPassword":{
+    "emailId":"jeroshirley@gmail.com" ,
+    "password":"World@123"
+    }
+}

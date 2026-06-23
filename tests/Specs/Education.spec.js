@@ -51,7 +51,8 @@ test('DeleteEducation', async ({ page }) => {
     //education page
     const educationPage=new EducationPage(page);
     await educationPage.openEducationTab();
-    await educationPage.addEducation(deleteEducation.DeleteEducation.College,
+    await educationPage.addEducation(
+        deleteEducation.DeleteEducation.College,
      deleteEducation.DeleteEducation.Country,
      deleteEducation.DeleteEducation.Title,
      deleteEducation.DeleteEducation.Degree,
